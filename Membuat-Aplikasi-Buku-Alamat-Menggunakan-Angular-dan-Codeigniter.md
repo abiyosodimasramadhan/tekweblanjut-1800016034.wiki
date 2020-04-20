@@ -274,7 +274,15 @@ Anda perlu memasang modul HTTP pada app.module.ts seperti tampak pada kode di ba
 
 ![46](https://user-images.githubusercontent.com/62317755/79780101-9d2b0800-8365-11ea-8d52-c827ccccab7d.jpeg)
 
+14. Menampilkan Data Server
 
+Langkah Pertama yang harus di buat adalah Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat.
+
+![5](https://user-images.githubusercontent.com/62317755/79780609-5b4e9180-8366-11ea-9e84-2338efbb4671.JPG)
+
+- Selanjutnya membuka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
+
+![47](https://user-images.githubusercontent.com/62317755/79781213-550ce500-8367-11ea-838d-04cf82626485.JPG)
 
 
 
