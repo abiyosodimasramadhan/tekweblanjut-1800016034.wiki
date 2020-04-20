@@ -1,0 +1,257 @@
+1. Pengantar
+
+![angular-JS-online-training-nareshit](https://user-images.githubusercontent.com/62317755/79688228-139d0c80-8277-11ea-83ed-7ca8bd2718ca.jpg)
+
+- Skema Aplikasi
+
+Skema aplikasi yang akan kita buat adalah seperti ditunjukkan pada gambar berikut ini:
+
+![1d8645c628462c1c](https://user-images.githubusercontent.com/62317755/79688345-f1f05500-8277-11ea-9033-711bbf82e345.png)
+
+- Mengapa Angular
+
+Angular adalah sebuah platform untuk mengembangkan front–end dari sebuah aplikasi web yang berbasis open source. Platform ini dikembangkan oleh tim Google dan komunitas open source Angular. Platform ini menggunakan bahasa Typescript, sebuah pengembangan dari bahasa Javascript yang merupakan bahasa utama yang digunakan untuk web development. Angular sendiri merupakan platform yang dibangun untuk meningkatkan performa dari AngularJS.
+
+2. Kebutuhan Sistem
+
+Langkah selanjutnya melakukan persiapan untuk instalasi Angular adalah NodeJS.
+
+3. Instalasi Angular
+
+Angular tersedia dalam berbagai macam Sistem Operasi (SO) diantaranya Linux, Windows, dan Mac. Panduan teknis untuk instalasi Angular dapat disimak melalui website resmi https://angular.io
+Berikut merupakan contoh Angular yang sudah kita instal pada Sistem operasi (SO) Windowns.'
+
+![18](https://user-images.githubusercontent.com/62317755/79688594-6e376800-8279-11ea-93f5-43685c6e4b95.JPG)
+
+![19](https://user-images.githubusercontent.com/62317755/79688453-a4c0b300-8278-11ea-8bce-ec1f5754b63b.JPG)
+
+4. Memulai Angular
+
+Kita akan membuat project baru Angular dilakukan menggunakan command line (cmd) NodeJs jika menggunakan Windows atau aplikasi Terminal jika menggunakan Linux. Tulislah perintah berikut:
+
+ng new BUKU
+
+ - Perintah tersebut akan menghasilkan output Would you like to add Angular routing? (y/N). Ketik y untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman.
+
+- Selanjutnya akan muncul pertanyaan Which stylesheet format would you like to use?. Pilihlah CSS untuk membuat pengaturan style desain menggunakan CSS.
+
+Tampilan proses pembuatan proyek baru adalah seperti gambar berikut ini:
+
+![8](https://user-images.githubusercontent.com/62317755/79688944-f3bc1780-827b-11ea-963c-a315cfa3ece7.JPG)
+
+Pastikan perangkat Anda terhubung dengan jaringan internet saat membuat proyek Angular baru. Karna ada beberapa paket yang mengharuskan perangkat terhubung dengan jaringaninternet.
+
+Perintah ng new BUKU akan menghasilkan folder baru bernama BUKU. Selanjutnya arahkan terminal kedalam folder yang baru yang anda buat. Jika Anda menggunakan sistem operasi linux cukup dengan membuka file explorer kemudian klik kanan dan pilih Terminal. 
+
+Kemudian anda masuk kedalam folder aplikasi Angular tulislah perintah ng serve di  command line (cmd).
+
+seperti pada gambar beriku:
+
+
+![9](https://user-images.githubusercontent.com/62317755/79689201-7396b180-827d-11ea-9116-2de616ced4a1.JPG)
+
+Tanda proses ini berhasil adalah munculnya informasi Compiled successfully. Buka browser Anda dan arahkan ke alamat localhost:4200. Artinya sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200.
+
+- Struktur File Angular
+
+kita harus memahami struktur file pada Angular itu apa saja. Struktur file pada Angular adalah sebagai berikut:
+
+![10](https://user-images.githubusercontent.com/62317755/79689643-629b6f80-8280-11ea-9dcf-ee6f5cc45f1b.JPG)
+
+File utama yang terdapat pada folder app. Folder tersebut berisi beberapa file diantaranya:
+
+![11](https://user-images.githubusercontent.com/62317755/79689831-8612ea00-8281-11ea-858a-ebfe34e53ef5.JPG)
+
+- app-routing-module.ts untuk mengatur navigasi.
+- app.component.css untuk membuat style desain user interface
+- app.component.html untuk membuat desain user interface.
+- app.component.spec.ts
+- app.component.ts untuk menuliskan perintah-perintah program termasuk algoritma.
+- app.module.ts file utama aplikasi untuk mengatur library-libary yang digunakan termasuk mengatur routing dan component yang digunakan.
+
+5. Memasang Template
+
+![12](https://user-images.githubusercontent.com/62317755/79689989-64fec900-8282-11ea-8e1b-08807905158b.JPG)
+
+Material desain template dapat diakses melalui http://material.angular.io. Untuk mengintegrasikan MD kedalam project Angular tulis perintah berikut sebagai berikutr:
+
+ng add @angular/material
+
+- Menerapkan Template dalam Aplikasi
+Sekarang kita akan memasang beberapa komponen UI kedalam aplikasi dengan langkah berikut ini:
+
+- Memasukkan modul komponen Material Desain kedalam modul app.module.ts
+Buka file app.module.ts dan import modul maerial desain seperti pada kode program berikut:
+
+![13](https://user-images.githubusercontent.com/62317755/79690321-0fc3b700-8284-11ea-8461-ebb403a3d9a0.JPG)
+
+- Memasukkan komponen desain pada app.component.html
+
+![14](https://user-images.githubusercontent.com/62317755/79690480-c758c900-8284-11ea-911f-413df1a42198.JPG)
+
+6. Membuat Desain UI
+
+Desain User Interface (UI) yang akan kita buat adalah seperti pada gambar berikut:
+
+![WhatsApp Image 2020-04-07 at 17 20 27](https://user-images.githubusercontent.com/62317755/79690666-c07e8600-8285-11ea-8ff1-feff3464d1b9.jpeg)
+
+Dalam Pembuatan desain UI seperti tampilan diatas adalah menggunakan komponen-komponen pada Material Desain. Alur aktivitas yang akan kita buat adalah sebagai berikut:
+
+- Pengguna menekan tombol Tambah Alamat untuk membuat alamat baru kemudian sistem membuka dialog yang berisi formulir data alamat.
+- Setiap daftar alamat berisi 3 menu yaitu DETAIL, EDIT, dan DELETE. Menu detail akan membuka dialog detail alamat. Menu Edit akan membuka dialog edit data. Menu delete akan membuka dialog konfirmasi penghapusan data.
+
+7. Membuat Toolbar
+
+Modul komponen toolbar sudah kita lakukan pada tahap sebelum tadi. Selanjutnya kita akan menambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah-langkah berikut ini:
+
+- Tambahkan CSS pada file app.component.css dengan kode berikut ini:
+
+![15](https://user-images.githubusercontent.com/62317755/79690836-ccb71300-8286-11ea-96b0-437b2015a096.JPG)
+
+- Tambahkan modul komponen Button pada app.module.ts
+
+![16](https://user-images.githubusercontent.com/62317755/79691184-456a9f00-8288-11ea-8be2-63307a09f115.JPG)
+
+- Tambahkan button pada app.component.html didalam Toolbar.
+
+![17](https://user-images.githubusercontent.com/62317755/79691340-291b3200-8289-11ea-898a-e8d30dd6e8e5.JPG)
+
+8. Membuat Card Daftar Alamat
+Card daftar alamat digunakan untuk menampilkan data alamat. Komponen yang dugunakan adalah Card, List, Icon, dan Button.
+
+- Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
+
+![18](https://user-images.githubusercontent.com/62317755/79691773-916b1300-828b-11ea-8229-7608b7c845b0.JPG)
+
+- Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab itu Anda perlu menambahkan gambar dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
+
+![19](https://user-images.githubusercontent.com/62317755/79691873-1bb37700-828c-11ea-9ad4-005b657ae326.JPG)
+
+- Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
+
+![20](https://user-images.githubusercontent.com/62317755/79691905-48678e80-828c-11ea-9dd6-804c1fba3f2c.JPG)
+
+- Membuat List Menu
+
+Daftar menu yang akan kita tampilkan adalah DETAIL, EDIT, dan DELETE. 
+
+![21](https://user-images.githubusercontent.com/62317755/79692031-07bc4500-828d-11ea-99c5-04c3cae2a45a.JPG)
+
+- Maka untuk menambahkan menu pada list, kita tambahkan kode HTML pada file app.component.html yang sebelumnya sudah diberikan kode untuk menampilkan Card dan List. Tambahkan kode pada bagian berikut ini:
+Pada app.module.ts
+
+![22](https://user-images.githubusercontent.com/62317755/79692101-7f8a6f80-828d-11ea-8cf3-95ffeac28089.JPG)
+
+Pada app.component.html
+
+![23](https://user-images.githubusercontent.com/62317755/79692188-fa538a80-828d-11ea-9099-d5b73166869f.JPG)
+
+9. Dialog Penambahan Alamat
+Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Tampilan dialog yang akan kita buat adalah seperti pada gambar berikut:
+
+![24](https://user-images.githubusercontent.com/62317755/79692277-67ffb680-828e-11ea-9186-25ec5c4f495e.JPG)
+
+Untuk menambahkan dialog perhatikan langkah-langkah berikut:
+
+- Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
+
+![25](https://user-images.githubusercontent.com/62317755/79692542-f7599980-828f-11ea-8b4d-ca260b5ccff0.JPG)
+
+- Membuat Component baru untuk membuat desain dialog. Melalui terminal dengan cara menuliskan perintah sebagai berikut.
+
+ng generate component tambah-alamat
+![1](https://user-images.githubusercontent.com/62317755/79692601-4d2e4180-8290-11ea-9e07-fc64b9260aed.JPG)
+
+- Secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah:
+
+![26](https://user-images.githubusercontent.com/62317755/79692841-96cb5c00-8291-11ea-9fef-ee3ea952919c.JPG)
+
+- Kemudian komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
+
+![27](https://user-images.githubusercontent.com/62317755/79692991-646e2e80-8292-11ea-9bf2-85fd5767f08d.JPG)
+
+- Kemudian membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
+
+![28](https://user-images.githubusercontent.com/62317755/79693069-cd55a680-8292-11ea-838d-a2d87cbb649e.JPG)
+
+- Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
+
+![29](https://user-images.githubusercontent.com/62317755/79693280-df841480-8293-11ea-95ce-adf68cd6ad41.JPG)
+Perintah diatas memanggil halaman TambahAlamatComponent yang ditampilkan dalam dialog.
+
+- Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
+
+![30](https://user-images.githubusercontent.com/62317755/79693434-ca5bb580-8294-11ea-9acd-48dc47d0f2e0.JPG)
+
+Perintah (click)="tambahAlamat() merupakan trigger untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan.
+
+10. Dialog Detail Alamat
+
+![31](https://user-images.githubusercontent.com/62317755/79693576-a187f000-8295-11ea-8ef6-68596a4530f6.JPG)
+
+Dialog detail alamat digunakan untuk menampilkan data alamat secara detail. Proses untuk membuat dialog detail alamat ini sama seperti saat membuat dialog tambah alamat. 
+
+- Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal.
+
+   ng generate component detail-alamat
+
+- Tambahkan kode HTML berikut ini pada detail-alamat.component.html:
+
+![32](https://user-images.githubusercontent.com/62317755/79693686-591d0200-8296-11ea-9fc7-ef0191810daa.JPG)
+
+Tambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts. Tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
+
+![33](https://user-images.githubusercontent.com/62317755/79694852-4528ce80-829d-11ea-9b06-b6e0a5a1115a.JPG)
+
+- Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
+
+
+![34](https://user-images.githubusercontent.com/62317755/79694948-01829480-829e-11ea-9d12-f2d73e657cd0.JPG)
+
+- Membuat Dialog Konfirmasi Hapus Data
+
+![35](https://user-images.githubusercontent.com/62317755/79694973-3a226e00-829e-11ea-9186-11cfe6b47ca9.JPG)
+
+- Selanjutnya pada kasus ini kita akan membuat konfirmasi menggunaka MatDialog. Ikuti langkah berikut ini.Pertama, membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular.
+
+ ng g c dialog-konfirmasi
+
+![3](https://user-images.githubusercontent.com/62317755/79695062-aef5a800-829e-11ea-80b8-b21f2da0889d.JPG)
+
+- Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
+
+![36](https://user-images.githubusercontent.com/62317755/79695223-d305b900-829f-11ea-89fe-e7a25e4c5b73.JPG)
+
+![37](https://user-images.githubusercontent.com/62317755/79695225-d436e600-829f-11ea-860e-81a0cbf4d867.JPG)
+
+- tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
+
+![38](https://user-images.githubusercontent.com/62317755/79695280-25df7080-82a0-11ea-9183-a78d136d14fe.JPG)
+
+- menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus.
+
+![39](https://user-images.githubusercontent.com/62317755/79695337-7a82eb80-82a0-11ea-900d-a7eea679f4bb.JPG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
