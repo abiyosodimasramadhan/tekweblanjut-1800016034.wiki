@@ -232,6 +232,16 @@ Tambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.mod
 
 ![39](https://user-images.githubusercontent.com/62317755/79695337-7a82eb80-82a0-11ea-900d-a7eea679f4bb.JPG)
 
+- Selanjutnya anda tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
+
+![40](https://user-images.githubusercontent.com/62317755/79775796-f6436d80-835e-11ea-9ad7-1ecb6212a12d.JPG)
+
+- Kemudian anda menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts. 
+
+![41](https://user-images.githubusercontent.com/62317755/79776030-520df680-835f-11ea-9a3e-129145f4c23b.JPG)
+
+Kondisional if(result == 'true') pada tahap ini adalah untuk mengeksekusi jika pengguna menyetujui konfirmasi untuk menghapusan. Jika variabel result bernilai true maka hal itu berarti pengguna menyetujui menghapusan data.
+
 
 
 
