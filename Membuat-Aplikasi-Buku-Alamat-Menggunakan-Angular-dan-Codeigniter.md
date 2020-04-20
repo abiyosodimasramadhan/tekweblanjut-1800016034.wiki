@@ -240,9 +240,39 @@ Tambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.mod
 
 ![41](https://user-images.githubusercontent.com/62317755/79776030-520df680-835f-11ea-9a3e-129145f4c23b.JPG)
 
-Kondisional if(result == 'true') pada tahap ini adalah untuk mengeksekusi jika pengguna menyetujui konfirmasi untuk menghapusan. Jika variabel result bernilai true maka hal itu berarti pengguna menyetujui menghapusan data.
+Kondisional if (result == 'true') pada tahap ini adalah untuk mengeksekusi jika pengguna menyetujui konfirmasi untuk menghapusan. Jika variabel result bernilai true maka hal itu berarti pengguna menyetujui menghapusan data.
 
+13. Membuat API menggunakan Codeigniter
 
+- Instalasi Codeigniter
+
+Framework PHP yang akan kita gunakan untuk membuat API adalah Codeigniter.
+
+- Mengatur Koneksi HTTP Angular
+
+Anda perlu memasang modul HTTP pada app.module.ts seperti tampak pada kode di bawah ini:
+
+![42](https://user-images.githubusercontent.com/62317755/79777622-b7fb7d80-8361-11ea-99a7-c5ab8e0860fc.JPG)
+
+- Langkah berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal.
+
+![4](https://user-images.githubusercontent.com/62317755/79778338-c7c79180-8362-11ea-827e-d1ff50f26a6c.JPG)
+
+- Tuliskan kode berikut ini pada file api.service.ts.
+
+![43](https://user-images.githubusercontent.com/62317755/79778733-6bb13d00-8363-11ea-90e9-05d570fc0cf4.JPG)
+
+- Membuat fungsi pada api.service.ts. Perhatikan kode di bawah ini:
+
+![44](https://user-images.githubusercontent.com/62317755/79778974-c9458980-8363-11ea-94cd-33a16db84be8.JPG)
+
+- Kemudian untuk memanggil data pada server melalui komponen app.component.ts. Anda tambahkan kode berikut ini pada file app.component.ts.
+
+![45](https://user-images.githubusercontent.com/62317755/79779328-6f918f00-8364-11ea-863b-8ba2bf7431eb.JPG)
+
+- Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut
+
+![46](https://user-images.githubusercontent.com/62317755/79780101-9d2b0800-8365-11ea-8d52-c827ccccab7d.jpeg)
 
 
 
