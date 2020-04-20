@@ -304,6 +304,9 @@ Langkah ketiga, update file app.component.html sehingga seperti pada kode beriku
 
 Kode *ngFor="let item of dataAlamat" yang ada pada tag list-item akan melakukan perulangan sepanjang data dataAlamat yang merupakan hasil dari pembacaan data pada server.
 
+![51](https://user-images.githubusercontent.com/62317755/79783696-41637d80-836b-11ea-83e8-3c220a1c5053.JPG)
+
+Gambar di atas merupakan contoh tampilan data yang berhasil diambil dari server.
 
 
 
