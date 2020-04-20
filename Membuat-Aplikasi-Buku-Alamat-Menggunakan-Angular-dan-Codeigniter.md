@@ -284,11 +284,25 @@ Langkah Pertama yang harus di buat adalah Mysql database. Untuk melakukan hal in
 
 ![47](https://user-images.githubusercontent.com/62317755/79781213-550ce500-8367-11ea-838d-04cf82626485.JPG)
 
+- Menampilkan Data pada Aplikasi Angular
 
+Langkah pertama yang anda harus lakukan adalah update file api.service.ts sehingga menjadi seperti kode berikut:
 
+![48](https://user-images.githubusercontent.com/62317755/79781670-0449bc00-8368-11ea-93b9-2807de0d4241.JPG)
 
+- kedua, Update file app.component.ts.
 
+![49](https://user-images.githubusercontent.com/62317755/79781825-5094fc00-8368-11ea-8083-5197d69fa78c.JPG)
 
+Selanjutnya jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser.
+
+![7](https://user-images.githubusercontent.com/62317755/79782261-fe080f80-8368-11ea-8f5a-fe6c71e2f562.JPG)
+
+Langkah ketiga, update file app.component.html sehingga seperti pada kode berikut:
+
+![50](https://user-images.githubusercontent.com/62317755/79782506-6ce56880-8369-11ea-936f-4b3802e80768.JPG)
+
+Kode *ngFor="let item of dataAlamat" yang ada pada tag list-item akan melakukan perulangan sepanjang data dataAlamat yang merupakan hasil dari pembacaan data pada server.
 
 
 
