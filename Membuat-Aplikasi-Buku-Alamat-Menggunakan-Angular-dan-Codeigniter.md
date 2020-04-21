@@ -407,6 +407,9 @@ Kondisional if(data.id == undefined) pada fungsi simpan(data) adalah untuk membe
 
 - File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
 
+![69](https://user-images.githubusercontent.com/62317755/79874579-bb9b0d00-8412-11ea-929f-166db26b43c0.JPG)
+
+
 
 
 
