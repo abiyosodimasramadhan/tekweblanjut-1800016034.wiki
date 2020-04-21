@@ -336,6 +336,26 @@ Setelah dialog penambahan data ditampilkan dan pengguna sudah mengisi data lalu 
 
 ![56](https://user-images.githubusercontent.com/62317755/79868469-2431bc00-840a-11ea-8341-05ef7d9e14ab.JPG)
 
+16. Menampilkan Data
+
+- Pertama sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
+
+![57](https://user-images.githubusercontent.com/62317755/79869031-01ec6e00-840b-11ea-9990-011517ac83ed.JPG)
+
+Membuka detail alamat dieksekusi oleh perintah (click)="detailAlamat(item)".
+
+- Selanjutnta yang kedua buka file app.component.ts dan sesuaikan kode dengan kode di bawah ini:
+
+![58](https://user-images.githubusercontent.com/62317755/79869278-5394f880-840b-11ea-8cc1-f301cee8d48b.JPG)
+
+Atribut data:item pada object dialogRef akan mengirimkan data item ke komponen dialog detail data.
+
+- Ketiga buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti di bawah ini:
+
+![59](https://user-images.githubusercontent.com/62317755/79869619-d5852180-840b-11ea-90bf-700c9066c83d.JPG)
+
+
+
 
 
 
