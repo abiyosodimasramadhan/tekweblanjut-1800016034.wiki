@@ -354,6 +354,59 @@ Atribut data:item pada object dialogRef akan mengirimkan data item ke komponen d
 
 ![59](https://user-images.githubusercontent.com/62317755/79869619-d5852180-840b-11ea-90bf-700c9066c83d.JPG)
 
+Object data : any merupakan variabel yang dapat dibaca pada komponen HTML.
+
+- Keempat membuka file detail-alamat.component.html dan sesuaikan kode menjadi seperti di bawah ini:
+
+![59](https://user-images.githubusercontent.com/62317755/79869910-52180000-840c-11ea-8ccc-911e550dd274.JPG)
+
+{{data.nama}} akan menampilkan variabel nama yang diperoleh dari list data. Nama atribut pada objek data merupakan nama atribut yang ada pada database.
+
+17. Memperbarui Data
+
+- Pertama, buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
+
+![61](https://user-images.githubusercontent.com/62317755/79870070-94d9d800-840c-11ea-866e-fd510fd11496.JPG)
+
+- Selanjutnya yang Kedua sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti di bawah ini:
+
+![62](https://user-images.githubusercontent.com/62317755/79870191-ce124800-840c-11ea-8407-c4d2ad6a22b4.JPG)
+
+Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan pada formulir. 
+
+- yang ketiga anda sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini:
+
+![63](https://user-images.githubusercontent.com/62317755/79870415-2b0dfe00-840d-11ea-8dd0-44257787ea74.JPG)
+
+- Variabel data akan diisi oleh data detail alamat jika nilai variabel itemData bernilai null. Kita juga perlu melakukan modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada. Sesuaikan kode pada app.component.ts menjadi seperti berikut ini:
+
+![64](https://user-images.githubusercontent.com/62317755/79870565-5f81ba00-840d-11ea-9489-a2207df6d735.JPG)
+
+Kondisional if(data.id == undefined) pada fungsi simpan(data) adalah untuk membedakan fungsu tambah baru atau pembaruan data. Jika variabel data tidak memiliki atribut id maka berarti formulir tersebut adalah formulir baru. 
+
+18. Menghapus Data
+
+- Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti di bawah ini:
+
+![65](https://user-images.githubusercontent.com/62317755/79870946-e898f100-840d-11ea-9711-a2c387e0963b.JPG)
+
+-Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
+
+![66](https://user-images.githubusercontent.com/62317755/79871183-357cc780-840e-11ea-894f-2ef1975052f9.JPG)
+
+19. Mendistribusikan Aplikasi ke Website
+
+- Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah di bawah ini:
+
+
+![67](https://user-images.githubusercontent.com/62317755/79871627-d3709200-840e-11ea-968e-59b56ebf207a.JPG)
+
+- Perintah tersebut akan menciptakan folder dist pada proyek Angular.
+
+![68](https://user-images.githubusercontent.com/62317755/79871769-10d51f80-840f-11ea-85a4-2f2499ac9618.JPG)
+
+- File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
+
 
 
 
