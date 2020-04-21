@@ -308,6 +308,35 @@ Kode *ngFor="let item of dataAlamat" yang ada pada tag list-item akan melakukan 
 
 Gambar di atas merupakan contoh tampilan data yang berhasil diambil dari server.
 
+15. Menambahkan Data Baru
+
+- Selanjutnya kita akan memanfaatkan desain UI dialog tambah data baru untuk menyimpan data ke database. Buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini:
+
+![52](https://user-images.githubusercontent.com/62317755/79865929-33166f80-8406-11ea-97c6-18d5f82785d2.JPG)
+
+Simpan (data) berfungsi untuk Data tersebut akan diterima oleh aplikasi API Codeigniter melalui fungsi data_post() pada Class Api.php.
+
+-  Kemudian buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode di bawah ini:
+
+![53](https://user-images.githubusercontent.com/62317755/79867434-85589000-8408-11ea-9c84-34b0892b4f53.JPG)
+
+ApiService digunakan untuk mengakses service dan matDialogRef digunakan untuk menutup dialog setelah data berhasil disimpan oleh fungsi simpan(data). Parameter data pada fungsi simpan() diperoleh dari trigger tombol yang terdapat pada tambah-alamat.component.html.
+
+- Kemudian buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti di bawah ini:
+
+![54](https://user-images.githubusercontent.com/62317755/79867886-3bbc7500-8409-11ea-8880-d68de4cb4d51.JPG)
+
+- Tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaikan kode dengan tambahan di bawah ini:
+
+![55](https://user-images.githubusercontent.com/62317755/79868182-bdac9e00-8409-11ea-8b6f-bd050d79a6af.JPG)
+
+- Membuat List Daftar Alamat Otomatis Diperbarui
+
+Setelah dialog penambahan data ditampilkan dan pengguna sudah mengisi data lalu menyimpannya, dialog akan ditutup otomatis oleh perintah this.dialogRef.close(true); yang ada pada langkah ke-2. Tapi setelah dialog tertutup data baru tersebut belum masuk ke daftar alamat. Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini:
+
+![56](https://user-images.githubusercontent.com/62317755/79868469-2431bc00-840a-11ea-8341-05ef7d9e14ab.JPG)
+
+
 
 
 
